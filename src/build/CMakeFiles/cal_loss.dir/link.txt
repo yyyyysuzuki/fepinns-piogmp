@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -flto -shared  -o cal_loss.cpython-310-x86_64-linux-gnu.so CMakeFiles/cal_loss.dir/cal_loss.cpp.o CMakeFiles/cal_loss.dir/cal_matrix.cpp.o CMakeFiles/cal_loss.dir/GenMatrix.cpp.o 
